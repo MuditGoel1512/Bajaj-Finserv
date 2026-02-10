@@ -171,7 +171,7 @@ app.post('/bfhl', async (req, res) => {
       }
 
       try {
-        const model = genAI.getGenerativeModel({ model: 'gemini-pro' });
+        const model = genAI.getGenerativeModel({ model: 'gemini-2.5-flash' });
         const prompt = `Answer the following question in a single word or very short response: ${operationValue}`;
         
         const result = await model.generateContent(prompt);
